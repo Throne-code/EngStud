@@ -17,20 +17,29 @@
   const hasResponse=()=>!!run&&(run.questions[run.index]?.type==='text'?typeof run.typedAnswer==='string'&&!!run.typedAnswer.trim():run.selected!==null);
   const emptyProgress=()=>({xp:0,best:{},days:[],history:[]});
   const internationalRequirements={toeic:'intermediate',toefl:'upper',ielts:'advanced'};
-  let bank, curriculum, tenseBank, levelTests, eventCache, profile=null, progress=emptyProgress(), run=null, timer=null, route='', toastTimer;
+  let bank, curriculum, tenseBank, levelTests, eventCache, profile=null, progress=emptyProgress(), run=null, timer=null, route='', toastTimer, deviceId='';
   let caseFilter={tier:'all',interest:'all'};
-  let draft=null, setupMode='create', setupStep=1, pendingRoute='quests', known=[];
-  try {known=JSON.parse(localStorage.getItem('linguaquest-learners')||'[]');if(!Array.isArray(known))known=[];}catch(e){known=[];}
+  let draft=null, setupMode='create', setupStep=1, pendingRoute='quests';
+  function getDeviceId(){
+    try{
+      const saved=localStorage.getItem('linguaquest-device-id');
+      if(saved&&/^[a-zA-Z0-9_-]{24,80}$/.test(saved))return saved;
+    }catch(e){}
+    let id;
+    try{
+      const bytes=new Uint8Array(20);window.crypto.getRandomValues(bytes);
+      id='browser_'+Array.from(bytes,x=>x.toString(16).padStart(2,'0')).join('');
+    }catch(e){id='browser_'+Array.from({length:32},()=>Math.floor(Math.random()*16).toString(16)).join('');}
+    try{localStorage.setItem('linguaquest-device-id',id);}catch(e){}
+    return id;
+  }
   async function request(url,method='GET',body){
     const res=await fetch(url,{method,headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined});
     const data=await res.json();if(!res.ok)throw new Error(data.error||'Request failed.');return data;
   }
   function setProfile(learner){
     profile=learner;progress=learner?{...emptyProgress(),...learner.progress}:emptyProgress();
-    if(learner){
-      known=[...known.filter(x=>x.id!==learner.id),{id:learner.id,nickname:learner.nickname}];
-      try{localStorage.setItem('linguaquest-learner-id',learner.id);localStorage.setItem('linguaquest-learners',JSON.stringify(known));}catch(e){}
-    }
+    if(learner)try{localStorage.setItem('linguaquest-learner-id',learner.id);}catch(e){}
     updateProfile();
   }
   async function api(data){
@@ -184,25 +193,24 @@
     const button=form.querySelector('[type=submit]');button.disabled=true;error.textContent='';
     try{
       let legacy;
-      if(setupMode==='create'&&!known.length){try{legacy=JSON.parse(localStorage.getItem('linguaquest-progress')||'null');}catch(e){}}
-      const learner=await request(setupMode==='edit'?'api/learners/'+profile.id:'api/learners',setupMode==='edit'?'PUT':'POST',{...draft,progress:legacy});
+      if(setupMode==='create'){try{legacy=JSON.parse(localStorage.getItem('linguaquest-progress')||'null');}catch(e){}}
+      const learner=await request(setupMode==='edit'?'api/learners/'+profile.id:'api/learners',setupMode==='edit'?'PUT':'POST',{...draft,deviceId,progress:legacy});
       setProfile(learner);toast(setupMode==='edit'?'Profile updated.':'Explorer created!');
       const dest=setupMode==='edit'?'profile':pendingRoute;location.hash=dest;
       if(route===dest)navigate();
-    }catch(e){error.textContent=e.message;button.disabled=false;}
+    }catch(e){
+      if(setupMode==='create'&&e.message.includes('already has an explorer')){
+        try{const existing=await request('api/learners/device/'+encodeURIComponent(deviceId));setProfile(existing);toast('Your saved explorer is ready.');location.hash='dashboard';return;}catch(ignore){}
+      }
+      error.textContent=e.message;button.disabled=false;
+    }
   }
   function profilePage(){
     const level=activeTier();
     main.innerHTML=heading('Explorer profile','Your learning preferences and progress.')+
       '<section class="panel profile-panel"><div class="profile-hero"><span class="profile-large">'+art.icon('avatar',64)+'</span><div><div class="section-kicker">EXPLORER</div><h2>'+esc(profile.nickname)+'</h2><p>Level '+(Math.floor(progress.xp/100)+1)+' · '+progress.xp+' XP · '+streak()+' day streak</p></div></div>'+
       '<div class="profile-details"><div><span class="mini-label">CURRENT PATH</span><strong>'+level.name+' · '+level.range+'</strong></div><div><span class="mini-label">INTERESTS</span><strong>'+profile.interests.map(id=>esc(curriculum.interests.find(x=>x.id===id)?.name||id)).join(' · ')+'</strong></div></div>'+
-      '<div class="actions">'+go('edit-profile','Edit profile','btn')+go('leaderboard','Leaderboard','btn secondary')+'</div></section>'+
-      '<section class="practice-section"><div class="section-head"><div><div class="section-kicker">THIS DEVICE</div><h2>Other explorers</h2><p>Switch between profiles saved on this browser.</p></div></div><div class="known-list">'+
-      known.filter(x=>x.id!==profile.id).map(x=>'<button class="choice" data-switch="'+esc(x.id)+'">'+esc(x.nickname)+' →</button>').join('')+go('new-learner','+ Add another explorer','btn secondary')+'</div></section>';
-  }
-  async function switchProfile(id){
-    try{const learner=await request('api/learners/'+encodeURIComponent(id));setProfile(learner);toast('Switched to '+learner.nickname);location.hash='dashboard';}
-    catch(e){toast(e.message);}
+      '<div class="actions">'+go('edit-profile','Edit profile','btn')+go('leaderboard','Leaderboard','btn secondary')+'</div><p class="profile-device-note">One explorer profile is saved in this browser.</p></section>';
   }
   async function leaderboard(){
     main.innerHTML=heading('Leaderboard','See how explorers are progressing.')+'<section class="panel leaderboard-panel" id="ranking"><p class="muted">Loading rankings…</p></section>';
@@ -414,7 +422,9 @@
   function navigate(){
     clearInterval(timer);if(window.speechSynthesis)window.speechSynthesis.cancel();run=null;
     route=location.hash.slice(1)||'dashboard';const [kind,id,caseIndex]=route.split('/');
-    if(!profile&&!['dashboard','onboarding','leaderboard','new-learner','cases'].includes(kind)){
+    if(profile&&kind==='onboarding'){location.hash='dashboard';return;}
+    if(kind==='new-learner'){location.hash=profile?'profile':'onboarding';return;}
+    if(!profile&&!['dashboard','onboarding','leaderboard','cases'].includes(kind)){
       pendingRoute=route;location.hash='onboarding';return;
     }
     const active=kind==='lesson'?'quests':kind==='case'?'cases':kind==='test'?'tests':kind==='tense'?'tenses':kind==='event'?'dashboard':kind;
@@ -426,7 +436,6 @@
     else if(kind==='tenses')tenses(id);
     else if(kind==='event')startEvent();
     else if(kind==='onboarding')beginSetup('create');
-    else if(kind==='new-learner'){pendingRoute='dashboard';beginSetup('create');}
     else if(kind==='edit-profile')beginSetup('edit');
     else if(kind==='profile')profilePage();
     else if(kind==='leaderboard')leaderboard();
@@ -436,7 +445,6 @@
   }
   document.addEventListener('click',e=>{
     const goEl=e.target.closest('[data-go]');if(goEl){const dest=goEl.dataset.go;if(location.hash.slice(1)===dest)navigate();else location.hash=dest;return;}
-    const switchEl=e.target.closest('[data-switch]');if(switchEl){switchProfile(switchEl.dataset.switch);return;}
     const choice=e.target.closest('[data-choice]');
     if(choice&&run&&!run.graded&&!run.finished){run.selected=Number(choice.dataset.choice);renderQuestion();return;}
     const miniLeft=e.target.closest('[data-mini-left]');if(miniLeft){selectBonusPrompt(Number(miniLeft.dataset.miniLeft));return;}
@@ -491,8 +499,18 @@
     try{
       const [b,c,t,l]=await Promise.all(['data/bank.json','data/levels.json','data/tenses.json','data/level-tests.json'].map(url=>request(url)));
       bank=b;curriculum=c;tenseBank=t;levelTests=l;
+      deviceId=getDeviceId();
+      try{setProfile(await request('api/learners/device/'+encodeURIComponent(deviceId)));}catch(e){}
       let id;try{id=localStorage.getItem('linguaquest-learner-id');}catch(e){}
-      if(id){try{setProfile(await request('api/learners/'+encodeURIComponent(id)));}catch(e){toast('Saved explorer could not be loaded.');}}
+      if(!profile&&id){
+        try{
+          const saved=await request('api/learners/'+encodeURIComponent(id));
+          if(!saved.deviceId||saved.deviceId===deviceId){
+            const linked=saved.deviceId===deviceId?saved:await request('api/learners/'+encodeURIComponent(id),'PUT',{...saved,deviceId});
+            setProfile(linked);
+          }
+        }catch(e){toast('Saved explorer could not be loaded.');}
+      }
       window.addEventListener('hashchange',navigate);navigate();
       window.QuestExperience.welcome(()=>{if(!profile)location.hash='onboarding';});
       setInterval(countdown,1000);

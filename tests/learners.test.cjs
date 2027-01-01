@@ -31,13 +31,17 @@ test('nickname, profile persistence, progress and leaderboard', {timeout:15000},
     return {status:res.status,body:await res.json()};
   };
   try {
-    const profile = {nickname:'PixelLearner',startingTier:'beginner',interests:['travel']};
+    const profile = {nickname:'PixelLearner',startingTier:'beginner',interests:['travel'],deviceId:'browser_test_device_000000000001'};
     assert.equal((await call('/api/learners','POST',{...profile,nickname:''})).status,400);
     assert.equal((await call('/api/learners','POST',{...profile,interests:[]})).status,400);
+    assert.equal((await call('/api/learners','POST',{nickname:'NoDevice',startingTier:'beginner',interests:['travel']})).status,400);
     const created = await call('/api/learners','POST',profile);
     assert.equal(created.status,201);
     const id = created.body.id;
     assert.equal((await call('/api/learners','POST',{...profile,nickname:'pixellearner'})).status,409);
+    assert.equal((await call('/api/learners','POST',{...profile,nickname:'SecondExplorer'})).status,409);
+    assert.equal((await call('/api/learners/device/'+profile.deviceId)).body.id,id);
+    assert.equal((await call('/api/learners/device/browser_other_device_000000000001')).status,404);
     const updated = await call('/api/learners/'+id+'/progress','PUT',{progress:{best:{'lesson-a1-everyday':30},days:['Mon'],history:[]}});
     assert.equal(updated.body.progress.xp,30);
     const stale = await call('/api/learners/'+id+'/progress','PUT',{progress:{best:{'lesson-a1-everyday':10}}});
@@ -45,6 +49,7 @@ test('nickname, profile persistence, progress and leaderboard', {timeout:15000},
     assert.equal((await call('/api/learners/'+id)).body.nickname,'PixelLearner');
     assert.deepEqual((await call('/api/leaderboard')).body,[{nickname:'PixelLearner',xp:30}]);
     assert.equal((await call('/api/learners/'+id,'PUT',{...profile,nickname:'NewPixel',startingTier:'intermediate'})).body.startingTier,'intermediate');
+    assert.equal((await call('/api/learners','POST',{...profile,nickname:'SecondAfterEdit'})).status,409);
   } finally {
     await new Promise(resolve => server.close(resolve));
     const file = path.join(dir,'learners.json');

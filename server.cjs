@@ -67,6 +67,11 @@ function createApp(options = {}) {
   app.post('/api/learners', (req,res) => {
     const result=learners.create(req.body || {});res.status(result.status).json(result.body);
   });
+  app.get('/api/learners/device/:deviceId', (req,res) => {
+    const learner=learners.getByDeviceId(req.params.deviceId);
+    if (!learner) return res.status(404).json({error:'No explorer is linked to this browser.'});
+    res.json(learner);
+  });
   app.get('/api/learners/:id', (req,res) => {
     const learner=learners.get(req.params.id);
     if (!learner) return res.status(404).json({error:'Learner not found.'});

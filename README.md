@@ -22,7 +22,7 @@ Buka [http://127.0.0.1:8080](http://127.0.0.1:8080). Untuk memuat ulang server s
 
 Tingkat tersedia dari Beginner (A1–A2), Intermediate (B1), Upper intermediate (B2), hingga Advanced (C1–C2). Pemilihan awal dilakukan sendiri dan bukan hasil asesmen CEFR resmi.
 
-Profil dan progres tersimpan di `var/learners.json`. Browser menyimpan ID profil aktif dan daftar profil pada perangkat. Leaderboard menampilkan nickname dan XP dari penyimpanan server. Gunakan variabel lingkungan `LEARNER_DATA_DIR` untuk lokasi penyimpanan lain dan `PORT` untuk port lain.
+Profil dan progres tersimpan di `var/learners.json`. Satu browser menyimpan satu explorer; server menolak pendaftaran kedua dari ID browser yang sama dan memulihkan profil saat aplikasi dibuka kembali. Menghapus data situs atau memakai browser lain membuat ID browser baru, jadi mekanisme ini mencegah pembuatan berulang dari alur normal tetapi bukan verifikasi identitas. Leaderboard menampilkan nickname dan XP dari penyimpanan server. Gunakan variabel lingkungan `LEARNER_DATA_DIR` untuk lokasi penyimpanan lain dan `PORT` untuk port lain. Saat hosting, arahkan `LEARNER_DATA_DIR` ke volume persisten agar profil tidak hilang saat aplikasi dimulai ulang.
 
 ## Fitur
 

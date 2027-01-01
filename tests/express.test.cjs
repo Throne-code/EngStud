@@ -33,8 +33,15 @@ test('Express serves the dashboard, data and API', {timeout:15000}, async () => 
     assert.equal((await result.json()).corrected, 'He has a book.');
     const invalid = await fetch(base+'/api/learning', {method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify({action:'grade',id:'missing'})});
     assert.equal(invalid.status, 400);
-    const beginner=await fetch(base+'/api/learners',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({nickname:'TestBeginner',startingTier:'beginner',interests:['travel']})});
+    const deviceId='browser_http_test_000000000001';
+    const signup={nickname:'TestBeginner',startingTier:'beginner',interests:['travel'],deviceId};
+    const beginner=await fetch(base+'/api/learners',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(signup)});
     const learner=await beginner.json();
+    assert.equal(beginner.status,201);
+    const sameBrowser=await fetch(base+'/api/learners',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({...signup,nickname:'SecondExplorer'})});
+    assert.equal(sameBrowser.status,409);
+    const restored=await fetch(base+'/api/learners/device/'+deviceId);
+    assert.equal((await restored.json()).id,learner.id);
     const locked=await fetch(base+'/api/learning',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'grade',id:'level-intermediate',index:0,answer:0,learnerId:learner.id})});
     assert.equal(locked.status,403);
     assert.equal((await locked.json()).requiredLevel,'Intermediate');

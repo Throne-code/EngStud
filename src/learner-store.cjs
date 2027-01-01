@@ -45,6 +45,9 @@ function validateProfile(input) {
   if (!interests.length) return {error:'Choose at least one learning interest.'};
   return {nickname, interests, startingTier:input.startingTier};
 }
+function validDeviceId(value) {
+  return typeof value === 'string' && /^[a-zA-Z0-9_-]{24,80}$/.test(value);
+}
 function createStore(directory) {
   const file = path.join(directory, 'learners.json');
   function read() { return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : []; }
@@ -55,14 +58,17 @@ function createStore(directory) {
     fs.renameSync(temp,file);
   }
   function create(input) {
+    if (!validDeviceId(input.deviceId)) return {status:400, body:{error:'A valid browser identifier is required.'}};
     const profile = validateProfile(input);
     if (profile.error) return {status:400, body:profile};
     const rows = read();
+    if (rows.some(x => x.deviceId === input.deviceId)) return {status:409, body:{error:'This browser already has an explorer. Open the saved explorer or edit its profile.'}};
     if (rows.some(x => x.nickname.toLowerCase() === profile.nickname.toLowerCase())) return {status:409, body:{error:'That nickname is already in use.'}};
-    const learner = {id:randomUUID(), ...profile, progress:cleanProgress(input.progress), createdAt:new Date().toISOString()};
+    const learner = {id:randomUUID(), ...profile, deviceId:input.deviceId, progress:cleanProgress(input.progress), createdAt:new Date().toISOString()};
     rows.push(learner);write(rows);return {status:201, body:learner};
   }
   function get(id) {return read().find(x => x.id === id);}
+  function getByDeviceId(deviceId) {return validDeviceId(deviceId) ? read().find(x => x.deviceId === deviceId) : undefined;}
   function update(id, input, progressOnly = false) {
     const rows = read(), learner = rows.find(x => x.id === id);
     if (!learner) return {status:404, body:{error:'Learner not found.'}};
@@ -72,16 +78,22 @@ function createStore(directory) {
       for (const [key, value] of Object.entries(incoming.best)) best[key] = Math.max(best[key] || 0, value);
       learner.progress = cleanProgress({best, days:[...learner.progress.days,...incoming.days], history:incoming.history.length ? incoming.history : learner.progress.history});
     } else {
+      if (input.deviceId !== undefined) {
+        if (!validDeviceId(input.deviceId)) return {status:400, body:{error:'A valid browser identifier is required.'}};
+        if (rows.some(x => x.id !== id && x.deviceId === input.deviceId)) return {status:409, body:{error:'This browser already has an explorer.'}};
+        if (learner.deviceId && learner.deviceId !== input.deviceId) return {status:409, body:{error:'This explorer is already linked to another browser.'}};
+      }
       const profile = validateProfile(input);
       if (profile.error) return {status:400, body:profile};
       if (rows.some(x => x.id !== id && x.nickname.toLowerCase() === profile.nickname.toLowerCase())) return {status:409, body:{error:'That nickname is already in use.'}};
       Object.assign(learner,profile);
+      if (input.deviceId) learner.deviceId=input.deviceId;
     }
     write(rows);return {status:200, body:learner};
   }
   function leaderboard() {
     return read().map(x => ({nickname:x.nickname, xp:x.progress.xp})).sort((a,b) => b.xp-a.xp || a.nickname.localeCompare(b.nickname)).slice(0,100);
   }
-  return {create,get,update,leaderboard};
+  return {create,get,getByDeviceId,update,leaderboard};
 }
 module.exports = {createStore, cleanProgress, validateProfile};
