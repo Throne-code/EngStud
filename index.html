@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17172d">
+  <title>LinguaQuest — English learning adventure</title>
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/expedition.css">
+  <link rel="stylesheet" href="assets/experience.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="#dashboard" aria-label="LinguaQuest home"><span class="brand-mark" id="brandMark"></span><span>Lingua<span class="brand-accent">Quest</span></span></a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav id="sidebar" class="primary-nav" aria-label="Main navigation"><div id="navigation"></div></nav>
+      <div class="header-tools">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme" title="Toggle theme">
+          <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>
+          <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4a8.5 8.5 0 1 0 11.5 11.5z"/></svg>
+        </button>
+        <span class="header-xp" id="streakPill" title="Learning streak">🔥 <b>0</b></span>
+        <button class="profile-button" data-go="profile"><span class="top-avatar" id="topAvatar"></span><span id="profileName">Set up profile</span><span class="profile-chevron">⌄</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer"><span>✦ &nbsp; LinguaQuest</span><span>Learn · Play · Level up</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/art.js"></script>
+  <script src="assets/landscape.js"></script>
+  <script src="assets/experience.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

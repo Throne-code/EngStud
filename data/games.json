@@ -1,0 +1,21 @@
+{
+  "pairs": [
+    ["reliable", "able to be trusted"],
+    ["postpone", "move to a later time"],
+    ["crowded", "full of people"],
+    ["brief", "short in duration"],
+    ["generous", "willing to give"],
+    ["curious", "eager to learn"]
+  ],
+  "sprint": {
+    "id": "sprint",
+    "questions": [
+      {"skill":"Grammar","prompt":"She ___ to work by train.","options":["travel","travels","traveling","traveleds"],"answer":1,"why":"Use “travels” with she in the present simple."},
+      {"skill":"Grammar","prompt":"We ___ dinner when the phone rang.","options":["were eating","is eating","eat","has eaten"],"answer":0,"why":"The past continuous describes the ongoing action."},
+      {"skill":"Grammar","prompt":"He has lived here ___ three years.","options":["since","at","for","by"],"answer":2,"why":"Use “for” with a duration."},
+      {"skill":"Grammar","prompt":"If I had more time, I ___ learn Spanish.","options":["will","would","am","have"],"answer":1,"why":"The second conditional uses would + base verb."},
+      {"skill":"Grammar","prompt":"Neither of the answers ___ correct.","options":["are","be","is","were being"],"answer":2,"why":"In formal usage, “neither” takes a singular verb here."},
+      {"skill":"Grammar","prompt":"The report ___ yesterday.","options":["was finished","is finish","has finishing","were finish"],"answer":0,"why":"The past passive uses was + past participle."}
+    ]
+  }
+}

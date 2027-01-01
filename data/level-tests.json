@@ -1,0 +1,453 @@
+[
+  {
+    "id": "level-beginner",
+    "tier": "beginner",
+    "title": "Beginner",
+    "range": "A1–A2",
+    "minutes": 10,
+    "description": "Everyday words, simple grammar and short listening.",
+    "writing": "Write three sentences about your daily routine.",
+    "speaking": "Introduce yourself and describe your hometown.",
+    "questions": [
+      {
+        "skill": "Vocabulary",
+        "prompt": "What do you use to tell the time?",
+        "options": [
+          "A clock",
+          "A spoon",
+          "A shelf",
+          "A jacket"
+        ],
+        "answer": 0,
+        "why": "A clock shows the time."
+      },
+      {
+        "skill": "Grammar",
+        "type": "text",
+        "prompt": "Type the missing word: He ___ from Brazil.",
+        "answer": "is",
+        "acceptedAnswers": ["is"],
+        "why": "Use “is” with he."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "When does the shop open?",
+        "options": [
+          "At 8",
+          "At 9",
+          "At 10",
+          "At 11"
+        ],
+        "answer": 1,
+        "why": "The notice says 9 a.m.",
+        "passage": "Shop hours: Monday–Saturday, 9 a.m.–6 p.m."
+      },
+      {
+        "skill": "Listening",
+        "prompt": "What does the speaker want?",
+        "options": [
+          "A coffee",
+          "A sandwich",
+          "A juice",
+          "A salad"
+        ],
+        "answer": 1,
+        "why": "The speaker asks for a sandwich.",
+        "audio": "Could I have a sandwich, please?"
+      },
+      {
+        "skill": "Grammar",
+        "prompt": "There ___ two chairs in the room.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        "answer": 2,
+        "why": "Use “there are” for plural nouns."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "Where is Ben going?",
+        "options": [
+          "To the park",
+          "To school",
+          "To the airport",
+          "To work"
+        ],
+        "answer": 0,
+        "why": "Ben says he is going to the park.",
+        "passage": "Hi Mia, I'm going to the park. See you at five! Ben"
+      },
+      {
+        "skill": "Grammar",
+        "prompt": "My sister ___ coffee every morning.",
+        "options": ["drink", "drinks", "drinking", "drank"],
+        "answer": 1,
+        "why": "Use the third-person singular form “drinks” with “my sister.”"
+      },
+      {
+        "skill": "Vocabulary",
+        "prompt": "Where can you buy medicine?",
+        "options": ["At a pharmacy", "At a station", "At a bakery", "At a museum"],
+        "answer": 0,
+        "why": "A pharmacy sells medicine."
+      },
+      {
+        "skill": "Listening",
+        "prompt": "Where should the visitor go?",
+        "options": ["To the library", "To the bus stop", "To the café", "To the bank"],
+        "answer": 1,
+        "why": "The speaker directs the visitor to the bus stop.",
+        "audio": "The library is across the street. For the number six bus, wait at the stop beside the blue sign."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "What time will Noor meet Alex?",
+        "options": ["At 2:00", "At 2:30", "At 3:00", "At 3:30"],
+        "answer": 2,
+        "why": "Noor says she will meet Alex at three.",
+        "passage": "Hi Alex, I finish class at half past two. Let's meet outside the gym at three. Noor"
+      }
+    ]
+  },
+  {
+    "id": "level-intermediate",
+    "tier": "intermediate",
+    "title": "Intermediate",
+    "range": "B1",
+    "minutes": 12,
+    "description": "Follow stories and communicate in familiar situations.",
+    "writing": "Describe a recent trip and what you enjoyed.",
+    "speaking": "Explain how you usually prepare for an important meeting.",
+    "questions": [
+      {
+        "skill": "Grammar",
+        "prompt": "I ___ the report when you called.",
+        "options": [
+          "was writing",
+          "am write",
+          "have write",
+          "write"
+        ],
+        "answer": 0,
+        "why": "The past continuous describes an action in progress."
+      },
+      {
+        "skill": "Vocabulary",
+        "prompt": "“Put off the meeting” means ___ .",
+        "options": [
+          "cancel forever",
+          "postpone it",
+          "start it",
+          "attend it"
+        ],
+        "answer": 1,
+        "why": "Put off means postpone."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "Why did Maya take the bus?",
+        "options": [
+          "Her car was unavailable",
+          "She missed the train",
+          "She wanted exercise",
+          "The bus was free"
+        ],
+        "answer": 0,
+        "why": "Her car was being repaired.",
+        "passage": "Maya usually drives, but her car was being repaired, so she took the bus to work."
+      },
+      {
+        "skill": "Listening",
+        "prompt": "What has changed?",
+        "options": [
+          "The meeting room",
+          "The meeting day",
+          "The meeting time",
+          "The speaker"
+        ],
+        "answer": 2,
+        "why": "The start time moved to eleven.",
+        "audio": "The meeting will still be on Tuesday, but we'll start at eleven instead of ten."
+      },
+      {
+        "skill": "Grammar",
+        "type": "text",
+        "prompt": "Type the missing word: They have lived here ___ 2021.",
+        "answer": "since",
+        "acceptedAnswers": ["since"],
+        "why": "Use “since” with a starting point."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "What is the purpose of the message?",
+        "options": [
+          "To invite someone",
+          "To apologize for a delay",
+          "To ask for directions",
+          "To sell a ticket"
+        ],
+        "answer": 1,
+        "why": "The sender apologizes for arriving late.",
+        "passage": "I'm sorry I'll be twenty minutes late. The bus broke down. Please start without me."
+      },
+      {
+        "skill": "Grammar",
+        "prompt": "If we ___ the earlier train, we will arrive before lunch.",
+        "options": ["take", "took", "would take", "have taken"],
+        "answer": 0,
+        "why": "The first conditional uses present simple in the if-clause."
+      },
+      {
+        "skill": "Vocabulary",
+        "prompt": "The printer has “run out of” paper. What does this mean?",
+        "options": ["It has used all its paper", "It has printed too quickly", "It has been moved", "It has been repaired"],
+        "answer": 0,
+        "why": "“Run out of” means to have none left."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "Why was the garden project delayed?",
+        "options": ["The soil needed testing", "The volunteers were unavailable", "The tools were too expensive", "The site was sold"],
+        "answer": 0,
+        "why": "The group waited for the soil test results before planting.",
+        "passage": "The neighborhood garden group planned to plant in April. After testing the soil, the group found it needed treatment, so planting was moved to May. Volunteers will meet each Saturday once work begins."
+      },
+      {
+        "skill": "Listening",
+        "prompt": "What should the team do before Friday?",
+        "options": ["Send the draft to Nina", "Book a larger room", "Print the final report", "Cancel the client call"],
+        "answer": 0,
+        "why": "The speaker asks the team to send Nina the draft by Thursday.",
+        "audio": "The client call is still Friday afternoon. Please send Nina the draft by Thursday so she has time to review it."
+      }
+    ]
+  },
+  {
+    "id": "level-upper",
+    "tier": "upper",
+    "title": "Upper intermediate",
+    "range": "B2",
+    "minutes": 14,
+    "description": "Interpret arguments and nuanced communication.",
+    "writing": "Discuss one benefit and one drawback of remote work.",
+    "speaking": "Explain a change you would make to public transport.",
+    "questions": [
+      {
+        "skill": "Grammar",
+        "prompt": "Had I known about the delay, I ___ earlier.",
+        "options": [
+          "would leave",
+          "would have left",
+          "will leave",
+          "had leave"
+        ],
+        "answer": 1,
+        "why": "Use would have + participle in the result of a third conditional."
+      },
+      {
+        "skill": "Vocabulary",
+        "prompt": "A “tentative” agreement is ___ .",
+        "options": [
+          "final",
+          "provisional",
+          "secret",
+          "unfair"
+        ],
+        "answer": 1,
+        "why": "Tentative means provisional or not yet certain."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "What is the author's main qualification?",
+        "options": [
+          "The sample was small",
+          "The trial lasted decades",
+          "The results were negative",
+          "The method was free"
+        ],
+        "answer": 0,
+        "why": "The author notes the limited sample.",
+        "passage": "The trial produced encouraging results, although the relatively small sample limits how widely they can be applied."
+      },
+      {
+        "skill": "Listening",
+        "prompt": "What does the speaker imply?",
+        "options": [
+          "The proposal is rejected",
+          "The proposal needs revision",
+          "The proposal is final",
+          "The proposal is cheap"
+        ],
+        "answer": 1,
+        "why": "The speaker supports the idea but asks for clearer costs.",
+        "audio": "The proposal has potential, but I'd like to see a clearer breakdown of the costs before we proceed."
+      },
+      {
+        "skill": "Grammar",
+        "type": "text",
+        "prompt": "Type the missing word: The report, ___ was published yesterday, is available online.",
+        "answer": "which",
+        "acceptedAnswers": ["which"],
+        "why": "Use “which” in a nonrestrictive relative clause."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "Which conclusion is best supported?",
+        "options": [
+          "The policy may help",
+          "The policy guarantees success",
+          "The policy has failed",
+          "The policy is permanent"
+        ],
+        "answer": 0,
+        "why": "The evidence suggests a possible benefit.",
+        "passage": "Early feedback suggests the policy could improve attendance, but further observation is needed."
+      },
+      {
+        "skill": "Grammar",
+        "prompt": "Hardly ___ the lecture when the fire alarm sounded.",
+        "options": ["had begun", "the lecture had begun", "began", "has the lecture begun"],
+        "answer": 0,
+        "why": "“Hardly” at the start of the sentence takes inversion: “Hardly had … begun.”"
+      },
+      {
+        "skill": "Vocabulary",
+        "prompt": "To “mitigate” a problem is to ___ it.",
+        "options": ["make it less severe", "describe it in detail", "delay it indefinitely", "prove it impossible"],
+        "answer": 0,
+        "why": "Mitigate means to reduce the severity or impact of something."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "What limitation does the writer identify?",
+        "options": ["The study covered only one season", "The equipment was never tested", "The data came from several countries", "The participants chose their own results"],
+        "answer": 0,
+        "why": "The writer says the observations did not include winter conditions.",
+        "passage": "The restoration project increased bird activity near the wetland during spring and summer. Because observations ended in August, the team cannot yet determine whether the change persists through winter."
+      },
+      {
+        "skill": "Listening",
+        "prompt": "What is the speaker's main reservation?",
+        "options": ["The proposal lacks a maintenance plan", "The schedule begins too late", "The survey is too short", "The venue is difficult to reach"],
+        "answer": 0,
+        "why": "The speaker supports the proposal but asks how it will be maintained.",
+        "audio": "The pilot is promising, and I would support extending it. Before we commit, though, we need a clear plan for who will maintain the equipment after the first year."
+      }
+    ]
+  },
+  {
+    "id": "level-advanced",
+    "tier": "advanced",
+    "title": "Advanced",
+    "range": "C1–C2",
+    "minutes": 16,
+    "description": "Analyze implicit meaning, register and precise grammar.",
+    "writing": "Evaluate the claim that technology improves access to education.",
+    "speaking": "Defend a position on the limits of standardized assessment.",
+    "questions": [
+      {
+        "skill": "Grammar",
+        "prompt": "Not until the review ended ___ the decision.",
+        "options": [
+          "they announced",
+          "did they announce",
+          "they did announced",
+          "announced they"
+        ],
+        "answer": 1,
+        "why": "A fronted negative phrase triggers inversion."
+      },
+      {
+        "skill": "Vocabulary",
+        "prompt": "“The argument is tenuous” suggests it is ___ .",
+        "options": [
+          "well supported",
+          "weakly supported",
+          "widely known",
+          "too detailed"
+        ],
+        "answer": 1,
+        "why": "Tenuous means weak or lacking firm support."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "What is the author's stance?",
+        "options": [
+          "Unqualified approval",
+          "Cautious skepticism",
+          "Complete indifference",
+          "Open hostility"
+        ],
+        "answer": 1,
+        "why": "The author questions the strength of the inference.",
+        "passage": "The interpretation is plausible, yet it rests on assumptions that the available evidence scarcely substantiates."
+      },
+      {
+        "skill": "Listening",
+        "prompt": "What does the speaker's qualification convey?",
+        "options": [
+          "Unconditional support",
+          "Support subject to a condition",
+          "A firm rejection",
+          "A lack of interest"
+        ],
+        "answer": 1,
+        "why": "The endorsement is conditional on feasibility.",
+        "audio": "I would endorse the approach, provided that its implementation does not compromise access."
+      },
+      {
+        "skill": "Grammar",
+        "type": "text",
+        "prompt": "Type the missing word: The panel recommended that the finding ___ independently verified.",
+        "answer": "be",
+        "acceptedAnswers": ["be"],
+        "why": "The mandative subjunctive uses “be”."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "“The findings are not without merit” most nearly means ___ .",
+        "options": [
+          "They have some merit",
+          "They have no merit",
+          "They are conclusive",
+          "They are irrelevant"
+        ],
+        "answer": 0,
+        "why": "The double negative expresses measured approval."
+      },
+      {
+        "skill": "Grammar",
+        "prompt": "Were the evidence ___ more robust, the conclusion would be persuasive.",
+        "options": ["to be", "being", "is", "been"],
+        "answer": 0,
+        "why": "“Were … to be” forms a hypothetical conditional with subject-verb inversion."
+      },
+      {
+        "skill": "Vocabulary",
+        "prompt": "An “equivocal” response is best described as ___ .",
+        "options": ["open to more than one interpretation", "entirely unambiguous", "deliberately hostile", "based on direct measurement"],
+        "answer": 0,
+        "why": "Equivocal means ambiguous or uncertain in meaning."
+      },
+      {
+        "skill": "Reading",
+        "prompt": "Which inference is best supported by the passage?",
+        "options": ["The policy's effect may depend on local conditions", "The policy has already been adopted everywhere", "The comparison included every possible outcome", "The authors consider further study unnecessary"],
+        "answer": 0,
+        "why": "The passage reports different outcomes across settings and calls for more research.",
+        "passage": "Across the three districts, the revised schedule coincided with improved attendance in two and little change in the third. The authors caution that staffing and transport differences may have shaped these outcomes."
+      },
+      {
+        "skill": "Listening",
+        "prompt": "What does the lecturer suggest about the finding?",
+        "options": ["It is useful but should be interpreted cautiously", "It conclusively disproves earlier work", "It applies equally to every population", "It was produced without any assumptions"],
+        "answer": 0,
+        "why": "The lecturer notes the value of the finding while qualifying its scope.",
+        "audio": "The result is certainly suggestive. Still, because the sample came from a single region, we should resist treating it as a universal pattern until it has been replicated elsewhere."
+      }
+    ]
+  }
+]

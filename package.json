@@ -1,0 +1,17 @@
+{
+  "name": "linguaquest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pixel-art English learning adventure",
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "node --watch server.cjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "5.1.0"
+  }
+}

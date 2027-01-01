@@ -1,0 +1,52 @@
+[
+  {
+    "pattern": "\\b(he|she|it) go\\b",
+    "replace": "$1 goes",
+    "label": "Subject–verb agreement: use “goes” with he, she or it."
+  },
+  {
+    "pattern": "\\b(he|she|it) (eat|like|work|play|study|read|write)\\b",
+    "replace": "",
+    "label": "Check the verb ending after a third-person singular subject."
+  },
+  {
+    "pattern": "\\bI is\\b",
+    "replace": "I am",
+    "label": "Use “am” with I."
+  },
+  {
+    "pattern": "\\b(you|we|they) is\\b",
+    "replace": "$1 are",
+    "label": "Use “are” with you, we or they."
+  },
+  {
+    "pattern": "\\b(he|she|it) are\\b",
+    "replace": "$1 is",
+    "label": "Use “is” with he, she or it."
+  },
+  {
+    "pattern": "\\b(he|she|it) have\\b",
+    "replace": "$1 has",
+    "label": "Use “has” with a third-person singular subject."
+  },
+  {
+    "pattern": "\\bteh\\b",
+    "replace": "the",
+    "label": "Possible spelling mistake: “the”."
+  },
+  {
+    "pattern": "\\brecieve\\b",
+    "replace": "receive",
+    "label": "Correct the spelling of “receive”."
+  },
+  {
+    "pattern": "\\btheir is\\b",
+    "replace": "there is",
+    "label": "Use “there is” to introduce something."
+  },
+  {
+    "pattern": "\\b(a) (apple|orange|egg|umbrella)\\b",
+    "replace": "an $2",
+    "label": "Use “an” before a vowel sound."
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "id": "present-simple",
+    "name": "Present Simple",
+    "stage": "Foundation",
+    "usage": "Use it for routines, facts and repeated actions.",
+    "form": "Subject + base verb (add -s/-es for he, she, it)",
+    "examples": [
+      "She walks to work.",
+      "She does not walk to work.",
+      "Does she walk to work?"
+    ],
+    "cues": "usually, every day, often",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "My brother ___ coffee every morning.",
+        "options": [
+          "drink",
+          "drinks",
+          "drinking",
+          "drank"
+        ],
+        "answer": 1,
+        "why": "A singular third-person subject takes “drinks”."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "___ they live near here?",
+        "options": [
+          "Do",
+          "Does",
+          "Are",
+          "Did is"
+        ],
+        "answer": 0,
+        "why": "Use “do” with they in a present simple question."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Mia and Leo ___ lunch at school.",
+        "options": ["eat", "eats", "eating", "ate"],
+        "answer": 0,
+        "why": "Use the base form with the plural subject “Mia and Leo.”"
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Our train ___ at 7:15 every weekday.",
+        "options": ["leave", "leaves", "is leaving", "left"],
+        "answer": 1,
+        "why": "A scheduled routine uses the present simple; “train” takes “leaves.”"
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "How often ___ your cousin visit you?",
+        "options": ["do", "does", "is", "did"],
+        "answer": 1,
+        "why": "Use “does” with the third-person singular subject “your cousin.”"
+      }
+    ]
+  },
+  {
+    "id": "present-continuous",
+    "name": "Present Continuous",
+    "stage": "Foundation",
+    "usage": "Use it for actions happening now or temporary situations.",
+    "form": "Subject + am/is/are + verb-ing",
+    "examples": [
+      "They are cooking dinner.",
+      "They are not cooking dinner.",
+      "Are they cooking dinner?"
+    ],
+    "cues": "now, at the moment, currently",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "Look! The baby ___ .",
+        "options": [
+          "sleeps",
+          "slept",
+          "is sleeping",
+          "sleep"
+        ],
+        "answer": 2,
+        "why": "“Look” points to an action happening now."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "We ___ at a hotel this week.",
+        "options": [
+          "are staying",
+          "stays",
+          "stayed every",
+          "is stay"
+        ],
+        "answer": 0,
+        "why": "A temporary situation can use “are staying”."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Please be quiet; the baby ___.",
+        "options": ["is sleeping", "sleeps", "slept", "sleep"],
+        "answer": 0,
+        "why": "The action is happening now, so use am/is/are + verb-ing."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "I ___ with my aunt until my apartment is ready.",
+        "options": ["stay", "stayed", "am staying", "stays"],
+        "answer": 2,
+        "why": "A temporary arrangement can use the present continuous."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Why ___ you wearing a coat indoors?",
+        "options": ["do", "are", "did", "have"],
+        "answer": 1,
+        "why": "Present continuous questions use am/is/are before the subject."
+      }
+    ]
+  },
+  {
+    "id": "past-simple",
+    "name": "Past Simple",
+    "stage": "Foundation",
+    "usage": "Use it for completed actions in the past.",
+    "form": "Subject + past form; did not + base verb",
+    "examples": [
+      "I visited the museum.",
+      "I did not visit the museum.",
+      "Did you visit the museum?"
+    ],
+    "cues": "yesterday, last week, ago",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "We ___ the train yesterday.",
+        "options": [
+          "take",
+          "taken",
+          "took",
+          "takes"
+        ],
+        "answer": 2,
+        "why": "“Took” is the past form of take."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "She did not ___ the email.",
+        "options": [
+          "sent",
+          "send",
+          "sends",
+          "sending"
+        ],
+        "answer": 1,
+        "why": "After “did not”, use the base form."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "They ___ a new café last Saturday.",
+        "options": ["open", "opened", "opening", "opens"],
+        "answer": 1,
+        "why": "“Last Saturday” marks a completed past action, so use “opened.”"
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "___ Maya call you yesterday?",
+        "options": ["Does", "Has", "Did", "Was"],
+        "answer": 2,
+        "why": "Past simple questions use did + subject + base verb."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "I ___ my phone on the train, but the driver found it.",
+        "options": ["lose", "lost", "losing", "have lost"],
+        "answer": 1,
+        "why": "The completed events happened in the past, so use the past form “lost.”"
+      }
+    ]
+  },
+  {
+    "id": "future-simple",
+    "name": "Future Simple",
+    "stage": "Foundation",
+    "usage": "Use will for predictions, spontaneous decisions and promises.",
+    "form": "Subject + will + base verb",
+    "examples": [
+      "I will call you tonight.",
+      "I will not call you tonight.",
+      "Will you call me tonight?"
+    ],
+    "cues": "tomorrow, probably, next year",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "I think it ___ rain tomorrow.",
+        "options": [
+          "will",
+          "is will",
+          "did",
+          "has"
+        ],
+        "answer": 0,
+        "why": "“Will” can express a prediction."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Don't worry, I ___ help you.",
+        "options": [
+          "am",
+          "will",
+          "have",
+          "was"
+        ],
+        "answer": 1,
+        "why": "“Will” is commonly used for a promise."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "The clouds are dark; it ___ soon.",
+        "options": ["rains", "will rain", "raining", "has rained"],
+        "answer": 1,
+        "why": "“Will” can introduce a prediction about the future."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "I'll ___ you when I get home.",
+        "options": ["called", "calling", "call", "calls"],
+        "answer": 2,
+        "why": "Use the base verb after will, including contracted “I'll.”"
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "___ we need to bring our notebooks tomorrow?",
+        "options": ["Will", "Did", "Are", "Has"],
+        "answer": 0,
+        "why": "A future simple question begins with “will.”"
+      }
+    ]
+  },
+  {
+    "id": "past-continuous",
+    "name": "Past Continuous",
+    "stage": "Developing",
+    "usage": "Use it for an action in progress at a past time or interrupted by another action.",
+    "form": "Subject + was/were + verb-ing",
+    "examples": [
+      "We were waiting outside.",
+      "We were not waiting outside.",
+      "Were you waiting outside?"
+    ],
+    "cues": "while, when, at 8 p.m.",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "I ___ dinner when the lights went out.",
+        "options": [
+          "was cooking",
+          "am cooking",
+          "were cook",
+          "cook"
+        ],
+        "answer": 0,
+        "why": "The cooking was in progress when another event happened."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "They ___ at midnight.",
+        "options": [
+          "was sleeping",
+          "were sleeping",
+          "are slept",
+          "sleeping"
+        ],
+        "answer": 1,
+        "why": "Use “were” with they."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "At 8 p.m. last night, she ___ for her exam.",
+        "options": ["studied", "was studying", "is studying", "studies"],
+        "answer": 1,
+        "why": "Past continuous describes an action in progress at a past time."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "While we ___ lunch, the doorbell rang.",
+        "options": ["were having", "have", "had", "are having"],
+        "answer": 0,
+        "why": "The lunch activity was in progress when the bell rang."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "What ___ you doing when I texted?",
+        "options": ["was", "are", "were", "did"],
+        "answer": 2,
+        "why": "Use “were” with “you” in a past continuous question."
+      }
+    ]
+  },
+  {
+    "id": "present-perfect",
+    "name": "Present Perfect",
+    "stage": "Developing",
+    "usage": "Use it for past experiences or actions connected to the present.",
+    "form": "Subject + have/has + past participle",
+    "examples": [
+      "She has finished the report.",
+      "She has not finished the report.",
+      "Has she finished the report?"
+    ],
+    "cues": "already, yet, ever, since, for",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "Have you ever ___ to London?",
+        "options": [
+          "went",
+          "go",
+          "been",
+          "going"
+        ],
+        "answer": 2,
+        "why": "“Been” is the past participle of be."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "He ___ the task already.",
+        "options": [
+          "has finished",
+          "have finish",
+          "is finish",
+          "has finish"
+        ],
+        "answer": 0,
+        "why": "Use “has” with he and a past participle."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "They ___ just ___ the tickets online.",
+        "options": ["have / bought", "did / bought", "has / buy", "are / buying"],
+        "answer": 0,
+        "why": "Present perfect uses have/has + past participle; “they” takes “have.”"
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "I ___ that film twice.",
+        "options": ["saw", "have seen", "am seeing", "see"],
+        "answer": 1,
+        "why": "Use present perfect for life experience when no finished past time is named."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Has Nina ___ her homework yet?",
+        "options": ["finish", "finished", "finishing", "finishes"],
+        "answer": 1,
+        "why": "Present perfect questions use has + past participle."
+      }
+    ]
+  },
+  {
+    "id": "present-perfect-continuous",
+    "name": "Present Perfect Continuous",
+    "stage": "Developing",
+    "usage": "Use it to emphasize an activity continuing from the past or recently in progress.",
+    "form": "Subject + have/has been + verb-ing",
+    "examples": [
+      "I have been studying for an hour.",
+      "I have not been studying lately.",
+      "Have you been studying?"
+    ],
+    "cues": "for, since, lately, all day",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "She ___ English since nine o'clock.",
+        "options": [
+          "has been studying",
+          "is study",
+          "have studied yesterday",
+          "was study"
+        ],
+        "answer": 0,
+        "why": "The activity began in the past and continues."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "How long ___ waiting?",
+        "options": [
+          "has you been",
+          "have you been",
+          "are you been",
+          "did you been"
+        ],
+        "answer": 1,
+        "why": "Use “have you been” with the -ing form."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "We ___ for the bus for half an hour.",
+        "options": ["waited", "have been waiting", "are wait", "had wait"],
+        "answer": 1,
+        "why": "The activity continues from the past, so use have been + verb-ing."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "It ___ all morning, so the streets are wet.",
+        "options": ["has been raining", "rained yesterday", "is rain", "have been rained"],
+        "answer": 0,
+        "why": "The ongoing recent activity explains the present result."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "How long ___ he ___ at this company?",
+        "options": ["has / been working", "have / working", "is / been work", "did / been working"],
+        "answer": 0,
+        "why": "Use has + been + verb-ing with the singular subject “he.”"
+      }
+    ]
+  },
+  {
+    "id": "future-continuous",
+    "name": "Future Continuous",
+    "stage": "Developing",
+    "usage": "Use it for an action that will be in progress at a future time.",
+    "form": "Subject + will be + verb-ing",
+    "examples": [
+      "We will be flying at noon.",
+      "We will not be flying at noon.",
+      "Will you be flying at noon?"
+    ],
+    "cues": "this time tomorrow, at noon",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "At this time tomorrow, I ___ on the plane.",
+        "options": [
+          "will be sitting",
+          "will sat",
+          "am sit",
+          "have sat"
+        ],
+        "answer": 0,
+        "why": "The action will be in progress at that future time."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Will they ___ with us next week?",
+        "options": [
+          "be staying",
+          "been stay",
+          "stayed",
+          "be stay"
+        ],
+        "answer": 0,
+        "why": "Use “will be” plus the -ing form."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "This evening at seven, they ___ dinner with us.",
+        "options": ["will be having", "had", "have", "will have had"],
+        "answer": 0,
+        "why": "Future continuous describes an activity in progress at a future time."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Don't call at noon; I ___ an interview then.",
+        "options": ["will be doing", "do", "did", "have done"],
+        "answer": 0,
+        "why": "The interview will be in progress at noon."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "___ you be using the computer later?",
+        "options": ["Do", "Will", "Have", "Were"],
+        "answer": 1,
+        "why": "Future continuous questions begin with “will.”"
+      }
+    ]
+  },
+  {
+    "id": "past-perfect",
+    "name": "Past Perfect",
+    "stage": "Advanced",
+    "usage": "Use it to show that one past event happened before another past event.",
+    "form": "Subject + had + past participle",
+    "examples": [
+      "The train had left before we arrived.",
+      "The train had not left when we arrived.",
+      "Had the train left before you arrived?"
+    ],
+    "cues": "before, by the time, already",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "By the time we arrived, the film ___ .",
+        "options": [
+          "had started",
+          "has start",
+          "was start",
+          "will start"
+        ],
+        "answer": 0,
+        "why": "The film started before we arrived."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "She realized she ___ her keys at home.",
+        "options": [
+          "had left",
+          "has leave",
+          "had leave",
+          "will left"
+        ],
+        "answer": 0,
+        "why": "Leaving the keys happened before the realization."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "The guests ___ before we finished setting the table.",
+        "options": ["had arrived", "arrive", "have arrive", "will arrive"],
+        "answer": 0,
+        "why": "The guests arrived before another past event, so use past perfect."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "After he ___ the email, he noticed the attachment was missing.",
+        "options": ["had sent", "sends", "was send", "has sent"],
+        "answer": 0,
+        "why": "Sending happened before he noticed the problem."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "I couldn't open the door because I ___ my key inside.",
+        "options": ["had left", "have left", "leave", "will leave"],
+        "answer": 0,
+        "why": "Leaving the key happened before the later past problem."
+      }
+    ]
+  },
+  {
+    "id": "past-perfect-continuous",
+    "name": "Past Perfect Continuous",
+    "stage": "Advanced",
+    "usage": "Use it to emphasize the duration of an activity before a past event.",
+    "form": "Subject + had been + verb-ing",
+    "examples": [
+      "They had been waiting for an hour.",
+      "They had not been waiting long.",
+      "Had they been waiting long?"
+    ],
+    "cues": "for, since, before, until",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "He was tired because he ___ all night.",
+        "options": [
+          "had been working",
+          "has worked tomorrow",
+          "had work",
+          "will be working"
+        ],
+        "answer": 0,
+        "why": "The earlier activity explains his past tiredness."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "They ___ for forty minutes before the bus arrived.",
+        "options": [
+          "had been talking",
+          "have been talk",
+          "had talking",
+          "will talk"
+        ],
+        "answer": 0,
+        "why": "Use “had been” plus -ing for duration before a past event."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "She ___ for the exam for weeks before she took it.",
+        "options": ["had been preparing", "has prepared", "was prepare", "will be preparing"],
+        "answer": 0,
+        "why": "Past perfect continuous emphasizes an activity's duration before a past event."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "His hands were cold because he ___ outside for an hour.",
+        "options": ["had been waiting", "waits", "has been wait", "will wait"],
+        "answer": 0,
+        "why": "The earlier continuing wait explains his past condition."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "How long ___ they ___ before the bus finally came?",
+        "options": ["had / been standing", "have / stand", "were / been standing", "did / been stand"],
+        "answer": 0,
+        "why": "Use had + been + verb-ing for duration before a past event."
+      }
+    ]
+  },
+  {
+    "id": "future-perfect",
+    "name": "Future Perfect",
+    "stage": "Advanced",
+    "usage": "Use it for something that will be completed before a future deadline.",
+    "form": "Subject + will have + past participle",
+    "examples": [
+      "I will have finished by Friday.",
+      "I will not have finished by Friday.",
+      "Will you have finished by Friday?"
+    ],
+    "cues": "by Friday, by then, by the time",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "By next month, we ___ the course.",
+        "options": [
+          "will have completed",
+          "will completing",
+          "have complete",
+          "had completing"
+        ],
+        "answer": 0,
+        "why": "The course will be complete before that future point."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Will she have ___ the report by noon?",
+        "options": [
+          "write",
+          "wrote",
+          "written",
+          "writing"
+        ],
+        "answer": 2,
+        "why": "“Written” is the past participle of write."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "By the end of this week, I ___ the first draft.",
+        "options": ["will have finished", "will finish yesterday", "had finished", "am finishing"],
+        "answer": 0,
+        "why": "Future perfect describes completion before a future deadline."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "The package ___ by the time you get home.",
+        "options": ["will have arrived", "has arrive", "had arriving", "is arrive"],
+        "answer": 0,
+        "why": "The arrival will be complete before the future time you get home."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "Will the team have ___ the project by June?",
+        "options": ["complete", "completing", "completed", "completes"],
+        "answer": 2,
+        "why": "Future perfect uses will have + past participle."
+      }
+    ]
+  },
+  {
+    "id": "future-perfect-continuous",
+    "name": "Future Perfect Continuous",
+    "stage": "Advanced",
+    "usage": "Use it to emphasize how long an activity will have continued by a future point.",
+    "form": "Subject + will have been + verb-ing",
+    "examples": [
+      "By June, I will have been teaching for ten years.",
+      "By June, I will not have been teaching for ten years.",
+      "Will you have been teaching for ten years by June?"
+    ],
+    "cues": "for, by June, by the time",
+    "questions": [
+      {
+        "skill": "Tenses",
+        "prompt": "By 6 p.m., she ___ for eight hours.",
+        "options": [
+          "will have been working",
+          "will have work",
+          "had been work",
+          "is working"
+        ],
+        "answer": 0,
+        "why": "The focus is duration up to a future point."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "By next year, how long will you ___ here?",
+        "options": [
+          "have been living",
+          "had live",
+          "have live",
+          "been lived"
+        ],
+        "answer": 0,
+        "why": "Use “will have been” plus -ing."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "By December, they ___ in this house for five years.",
+        "options": ["will have been living", "had live", "are living", "have lived yesterday"],
+        "answer": 0,
+        "why": "The tense emphasizes duration continuing up to a future point."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "At noon, I ___ for six hours without a break.",
+        "options": ["will have been driving", "was driving", "am drive", "have driving"],
+        "answer": 0,
+        "why": "The activity's duration will continue until the future time at noon."
+      },
+      {
+        "skill": "Tenses",
+        "prompt": "How long ___ you ___ at the company by the time you retire?",
+        "options": ["will / have been working", "have / worked", "are / working", "had / worked"],
+        "answer": 0,
+        "why": "Future perfect continuous asks about duration up to a future point."
+      }
+    ]
+  }
+]

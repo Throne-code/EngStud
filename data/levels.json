@@ -1,0 +1,702 @@
+{
+  "interests": [
+    {"id":"everyday","name":"Everyday life","icon":"book"},
+    {"id":"travel","name":"Travel","icon":"headphones"},
+    {"id":"career","name":"Career & work","icon":"scroll"},
+    {"id":"academic","name":"Academic study","icon":"book"},
+    {"id":"media","name":"Movies & media","icon":"game"},
+    {"id":"exams","name":"Exam prep","icon":"trophy"}
+  ],
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Beginner",
+      "range": "A1–A2",
+      "subtitle": "Build your foundation",
+      "icon": "book",
+      "color": "mint"
+    },
+    {
+      "id": "intermediate",
+      "name": "Intermediate",
+      "range": "B1",
+      "subtitle": "Speak with confidence",
+      "icon": "scroll",
+      "color": "gold"
+    },
+    {
+      "id": "upper",
+      "name": "Upper intermediate",
+      "range": "B2",
+      "subtitle": "Express complex ideas",
+      "icon": "potion",
+      "color": "lilac"
+    },
+    {
+      "id": "advanced",
+      "name": "Advanced",
+      "range": "C1–C2",
+      "subtitle": "Master nuance and style",
+      "icon": "trophy",
+      "color": "coral"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-everyday",
+      "tier": "beginner",
+      "title": "Everyday Essentials",
+      "icon": "book",
+      "color": "mint",
+      "interests": [
+        "everyday",
+        "media"
+      ],
+      "description": "Learn useful words for daily routines.",
+      "caseStudy": {"title":"Plan a busy morning","scenario":"Sam has class at nine, needs breakfast, and wants to borrow a book afterward.","mission":"Help Sam describe the routine and choose the right everyday words."},
+      "alternateCases": [{"title":"Get ready for a family visit","scenario":"Lina needs to eat breakfast, check the time, and pick up a library book before meeting her family.","mission":"Use everyday vocabulary and routine language to help Lina stay on schedule."}],
+      "level": "A1–A2",
+      "questions": [
+        {
+          "skill": "Vocabulary",
+          "prompt": "I usually ___ breakfast at seven.",
+          "options": [
+            "eat",
+            "drink",
+            "read",
+            "open"
+          ],
+          "answer": 0,
+          "why": "We use “eat” with a meal."
+        },
+        {
+          "skill": "Vocabulary",
+          "prompt": "The opposite of “early” is ___ .",
+          "options": [
+            "fast",
+            "late",
+            "small",
+            "near"
+          ],
+          "answer": 1,
+          "why": "Late is the opposite of early."
+        },
+        {
+          "skill": "Vocabulary",
+          "prompt": "Where do you borrow books?",
+          "options": [
+            "A bakery",
+            "A library",
+            "A station",
+            "A bank"
+          ],
+          "answer": 1,
+          "why": "A library lends books."
+        }
+      ]
+    },
+    {
+      "id": "a1-travel",
+      "tier": "beginner",
+      "title": "Travel Talk",
+      "icon": "headphones",
+      "color": "gold",
+      "interests": [
+        "travel",
+        "everyday"
+      ],
+      "description": "Understand simple travel announcements.",
+      "caseStudy": {"title":"Catch the connection","scenario":"You have a train to catch after landing and need to follow the station announcements.","mission":"Find the right gate, departure time, and ticket details."},
+      "alternateCases": [{"title":"Find the right bus","scenario":"A traveler has a day pass and must choose the correct stop and departure after arriving in a new town.","mission":"Listen for simple destination, time, and fare details."}],
+      "level": "A1–A2",
+      "questions": [
+        {
+          "skill": "Listening",
+          "prompt": "Where should passengers go?",
+          "options": [
+            "Gate 2",
+            "Gate 4",
+            "Gate 6",
+            "Gate 8"
+          ],
+          "answer": 1,
+          "why": "The announcement says gate four.",
+          "audio": "Flight 82 is now boarding at gate four."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What time does the train leave?",
+          "options": [
+            "Ten thirty",
+            "Eleven thirty",
+            "Ten fifteen",
+            "Nine thirty"
+          ],
+          "answer": 0,
+          "why": "The train leaves at ten thirty.",
+          "audio": "The next train to Oxford leaves at ten thirty."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "How much is the ticket?",
+          "options": [
+            "Five pounds",
+            "Ten pounds",
+            "Twelve pounds",
+            "Twenty pounds"
+          ],
+          "answer": 2,
+          "why": "The ticket costs twelve pounds.",
+          "audio": "A return ticket costs twelve pounds."
+        }
+      ]
+    },
+    {
+      "id": "a1-work",
+      "tier": "beginner",
+      "title": "Work & Study Basics",
+      "icon": "scroll",
+      "color": "lilac",
+      "interests": [
+        "career",
+        "academic",
+        "exams"
+      ],
+      "description": "Practice simple sentences for work and class.",
+      "caseStudy": {"title":"First day at the learning hub","scenario":"A new classmate is introducing themself and asking what they need for class.","mission":"Use simple present sentences to share basic facts and ask for supplies."},
+      "alternateCases": [{"title":"Meet the new teammate","scenario":"A new colleague is learning who works in the office and asking whether anyone has a pen.","mission":"Build clear beginner sentences about people, places, and simple questions."}],
+      "level": "A1–A2",
+      "questions": [
+        {
+          "skill": "Grammar",
+          "prompt": "She ___ a student.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": 1,
+          "why": "Use “is” with she."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "They ___ in an office.",
+          "options": [
+            "works",
+            "working",
+            "work",
+            "is work"
+          ],
+          "answer": 2,
+          "why": "Use the base verb with they."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "___ you have a pen?",
+          "options": [
+            "Do",
+            "Does",
+            "Is",
+            "Are"
+          ],
+          "answer": 0,
+          "why": "Use “do” to form this question."
+        }
+      ]
+    },
+    {
+      "id": "b1-travel",
+      "tier": "intermediate",
+      "title": "Travel Stories",
+      "icon": "headphones",
+      "color": "gold",
+      "interests": [
+        "travel",
+        "media"
+      ],
+      "description": "Follow spoken details in everyday stories.",
+      "caseStudy": {"title":"A change of travel plans","scenario":"A noisy hotel room and a delayed flight force a traveler to adjust the day's itinerary.","mission":"Listen for reasons, sequence, and useful details before choosing the next step."},
+      "alternateCases": [{"title":"Make the most of a rainy day","scenario":"A traveler changes hotels, visits a covered market, and checks why the afternoon flight is late.","mission":"Connect the spoken details to the traveler's decisions and timeline."}],
+      "level": "B1",
+      "questions": [
+        {
+          "skill": "Listening",
+          "prompt": "Why did the speaker change hotels?",
+          "options": [
+            "It was expensive",
+            "It was noisy",
+            "It was closed",
+            "It was far away"
+          ],
+          "answer": 1,
+          "why": "The room was noisy at night.",
+          "audio": "We liked the location, but the room was noisy at night, so we moved to another hotel."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What did the speaker do after the tour?",
+          "options": [
+            "Caught a bus",
+            "Bought a ticket",
+            "Visited a market",
+            "Went to sleep"
+          ],
+          "answer": 2,
+          "why": "The speaker visited a market after the tour.",
+          "audio": "After the tour, I visited the market and bought some fruit."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "Why was the flight delayed?",
+          "options": [
+            "Heavy snow",
+            "A broken seat",
+            "A late passenger",
+            "Fog"
+          ],
+          "answer": 3,
+          "why": "The speaker mentions thick fog.",
+          "audio": "Our flight was delayed because of thick fog at the airport."
+        }
+      ]
+    },
+    {
+      "id": "b1-work",
+      "tier": "intermediate",
+      "title": "Workplace English",
+      "icon": "scroll",
+      "color": "lilac",
+      "interests": [
+        "career",
+        "exams"
+      ],
+      "description": "Handle common professional situations.",
+      "caseStudy": {"title":"Prepare the client update","scenario":"A team is finishing a report while confirming availability and describing how long they have worked together.","mission":"Choose verb forms and linking phrases that keep the update clear."},
+      "alternateCases": [{"title":"Coordinate a team presentation","scenario":"Colleagues are preparing slides, checking who can attend, and explaining how long the project has been underway.","mission":"Use accurate tense and linking language to keep a workplace update easy to follow."}],
+      "level": "B1",
+      "questions": [
+        {
+          "skill": "Grammar",
+          "prompt": "I ___ the report when the manager called.",
+          "options": [
+            "write",
+            "was writing",
+            "have written",
+            "am write"
+          ],
+          "answer": 1,
+          "why": "The past continuous describes the ongoing action."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "Please let me know ___ you can attend.",
+          "options": [
+            "whether",
+            "despite",
+            "unless",
+            "during"
+          ],
+          "answer": 0,
+          "why": "Whether introduces an indirect yes-or-no question."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "We have worked together ___ three years.",
+          "options": [
+            "since",
+            "for",
+            "by",
+            "at"
+          ],
+          "answer": 1,
+          "why": "Use “for” with a duration."
+        }
+      ]
+    },
+    {
+      "id": "b1-media",
+      "tier": "intermediate",
+      "title": "Media & Ideas",
+      "icon": "book",
+      "color": "mint",
+      "interests": [
+        "media",
+        "academic",
+        "everyday"
+      ],
+      "description": "Read for meaning and identify the main point.",
+      "caseStudy": {"title":"Choose a Friday event","scenario":"A community café hosts author talks while a weekly science show offers another option.","mission":"Compare short media notices and identify reliable details."},
+      "alternateCases": [{"title":"Pick a documentary to watch","scenario":"A community notice promotes a filmmaker talk, and a weekly science programme introduces a new subject.","mission":"Identify the main point, check which details are supported, and judge what is reliable."}],
+      "level": "B1",
+      "questions": [
+        {
+          "skill": "Reading",
+          "prompt": "What is the main point?",
+          "options": [
+            "The café closed",
+            "The café hosts free talks",
+            "Tickets are expensive",
+            "The library moved"
+          ],
+          "answer": 1,
+          "why": "The talks are the main subject.",
+          "passage": "A local café now hosts free talks on Fridays. Visitors can hear writers discuss their latest books."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "“Reliable” most nearly means ___ .",
+          "options": [
+            "Trustworthy",
+            "Unusual",
+            "Temporary",
+            "Noisy"
+          ],
+          "answer": 0,
+          "why": "A reliable source can be trusted."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "Which statement is supported?",
+          "options": [
+            "The show has ended",
+            "The show airs weekly",
+            "The show is a film",
+            "The show is live daily"
+          ],
+          "answer": 1,
+          "why": "Weekly means once a week.",
+          "passage": "The science show airs every Sunday and explores a different topic each week."
+        }
+      ]
+    },
+    {
+      "id": "b2-academic",
+      "tier": "upper",
+      "title": "Academic Arguments",
+      "icon": "book",
+      "color": "mint",
+      "interests": [
+        "academic",
+        "exams"
+      ],
+      "description": "Interpret claims and evidence in academic texts.",
+      "caseStudy": {"title":"Review a research claim","scenario":"A survey reports a link between sleep and test results, but its design has limits.","mission":"Separate evidence from causation and choose appropriately cautious wording."},
+      "alternateCases": [{"title":"Evaluate a campus energy study","scenario":"A report links lower energy use to a new campus policy, while noting that only two buildings were observed.","mission":"Distinguish the evidence from what the study cannot yet prove."}],
+      "level": "B2",
+      "questions": [
+        {
+          "skill": "Reading",
+          "prompt": "What does the evidence suggest?",
+          "options": [
+            "A correlation exists",
+            "A cause is proven",
+            "The study was cancelled",
+            "The sample was universal"
+          ],
+          "answer": 0,
+          "why": "An association alone does not establish causation.",
+          "passage": "The survey found an association between sleep duration and test performance. The authors caution that the design cannot establish causation."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "“Nevertheless” signals ___ .",
+          "options": [
+            "A contrast",
+            "A time sequence",
+            "A definition",
+            "An example"
+          ],
+          "answer": 0,
+          "why": "Nevertheless introduces a contrast."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "Which phrase is appropriately cautious?",
+          "options": [
+            "This always proves",
+            "This may indicate",
+            "This certainly causes",
+            "This cannot change"
+          ],
+          "answer": 1,
+          "why": "“May indicate” avoids overstating evidence."
+        }
+      ]
+    },
+    {
+      "id": "b2-career",
+      "tier": "upper",
+      "title": "Professional Communication",
+      "icon": "scroll",
+      "color": "lilac",
+      "interests": [
+        "career",
+        "exams"
+      ],
+      "description": "Refine tone and sentence structure at work.",
+      "caseStudy": {"title":"Negotiate a project deadline","scenario":"A team received data late and needs to request a revised timeline diplomatically.","mission":"Use conditional forms, tactful requests, and precise reference clauses."},
+      "alternateCases": [{"title":"Respond to a supplier delay","scenario":"A supplier has sent revised figures late, and a project lead must ask for time while keeping the relationship positive.","mission":"Choose conditional forms and diplomatic wording that state the request clearly."}],
+      "level": "B2",
+      "questions": [
+        {
+          "skill": "Grammar",
+          "prompt": "Had we received the data earlier, we ___ the deadline.",
+          "options": [
+            "would meet",
+            "would have met",
+            "will meet",
+            "meet"
+          ],
+          "answer": 1,
+          "why": "The inverted third conditional uses “would have” plus a participle."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "Choose the most diplomatic request.",
+          "options": [
+            "Send it now.",
+            "You must fix it.",
+            "Could you review the figures when you have a moment?",
+            "Why haven't you done it?"
+          ],
+          "answer": 2,
+          "why": "A polite modal and flexible timing soften the request."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "The proposal, ___ was revised yesterday, is ready.",
+          "options": [
+            "that",
+            "which",
+            "what",
+            "where"
+          ],
+          "answer": 1,
+          "why": "Use “which” in a nonrestrictive relative clause."
+        }
+      ]
+    },
+    {
+      "id": "b2-culture",
+      "tier": "upper",
+      "title": "Culture & Media",
+      "icon": "headphones",
+      "color": "gold",
+      "interests": [
+        "media",
+        "travel",
+        "everyday"
+      ],
+      "description": "Infer attitudes from spoken commentary.",
+      "caseStudy": {"title":"Review the exhibition visit","scenario":"Visitors discuss an exhibition, its captions, a surprising film ending, and access to the venue.","mission":"Read implied opinions and identify the concern behind each comment."},
+      "alternateCases": [{"title":"Discuss a local arts festival","scenario":"Visitors praise the performances but mention confusing signs, an unexpected ending, and a difficult journey home.","mission":"Infer attitudes and separate praise from the speaker's reservations."}],
+      "level": "B2",
+      "questions": [
+        {
+          "skill": "Listening",
+          "prompt": "What is the speaker's attitude?",
+          "options": [
+            "Cautiously positive",
+            "Entirely negative",
+            "Indifferent",
+            "Confused"
+          ],
+          "answer": 0,
+          "why": "The speaker welcomes the change while noting a concern.",
+          "audio": "The new exhibition is a welcome addition, although I wish the captions were more detailed."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What does the speaker imply?",
+          "options": [
+            "The ending was predictable",
+            "The ending was surprising",
+            "The film was too short",
+            "The sound was poor"
+          ],
+          "answer": 1,
+          "why": "The speaker did not expect the final reveal.",
+          "audio": "I thought I had the plot figured out, but the final scene completely caught me off guard."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What is the main concern?",
+          "options": [
+            "Ticket prices",
+            "Transport access",
+            "Opening hours",
+            "Food quality"
+          ],
+          "answer": 1,
+          "why": "The speaker highlights the lack of transport.",
+          "audio": "The venue is excellent, but getting there without a car is difficult."
+        }
+      ]
+    },
+    {
+      "id": "c1-reason",
+      "tier": "advanced",
+      "title": "Critical Reasoning",
+      "icon": "book",
+      "color": "mint",
+      "interests": [
+        "academic",
+        "exams"
+      ],
+      "description": "Evaluate subtle claims and academic hedging.",
+      "caseStudy": {"title":"Assess a public survey","scenario":"An online survey suggests a trend, but its volunteers may not represent the wider population.","mission":"Identify sampling limits and preserve the author's level of certainty."},
+      "alternateCases": [{"title":"Interpret a workplace poll","scenario":"A voluntary poll suggests staff support a new schedule, though most responses came from one department.","mission":"Notice how recruitment and coverage limits affect the strength of the conclusion."}],
+      "level": "C1–C2",
+      "questions": [
+        {
+          "skill": "Reading",
+          "prompt": "What limitation does the author identify?",
+          "options": [
+            "Selection bias",
+            "A lack of variables",
+            "A proven mechanism",
+            "A repeated experiment"
+          ],
+          "answer": 0,
+          "why": "Voluntary participation can introduce selection bias.",
+          "passage": "Participants volunteered through an online forum, so the sample may overrepresent individuals already interested in the topic."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "“The findings are at odds with the hypothesis” means ___ .",
+          "options": [
+            "They support it",
+            "They conflict with it",
+            "They repeat it",
+            "They define it"
+          ],
+          "answer": 1,
+          "why": "At odds with means in conflict with."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "Which statement preserves the original caution?",
+          "options": [
+            "The result is conclusive",
+            "The result is suggestive",
+            "The result is universal",
+            "The result is infallible"
+          ],
+          "answer": 1,
+          "why": "Suggestive indicates evidence without certainty."
+        }
+      ]
+    },
+    {
+      "id": "c1-persuade",
+      "tier": "advanced",
+      "title": "Professional Persuasion",
+      "icon": "trophy",
+      "color": "gold",
+      "interests": [
+        "career",
+        "academic"
+      ],
+      "description": "Use precise language in complex negotiations.",
+      "caseStudy": {"title":"Present the audit findings","scenario":"After an audit, a committee must communicate findings and recommend a policy change.","mission":"Use inversion, careful qualification, and formal recommendation language."},
+      "alternateCases": [{"title":"Pitch a revised service plan","scenario":"A board is considering a new service plan after an audit, but wants a firm recommendation with clear conditions.","mission":"Frame a persuasive proposal with precise qualifications and formal structures."}],
+      "level": "C1–C2",
+      "questions": [
+        {
+          "skill": "Grammar",
+          "prompt": "Not until the audit ended ___ the findings.",
+          "options": [
+            "the team published",
+            "did the team publish",
+            "the team did published",
+            "published the team"
+          ],
+          "answer": 1,
+          "why": "A fronted negative expression triggers subject–auxiliary inversion."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "Which phrase most clearly qualifies a proposal?",
+          "options": [
+            "Provided that costs remain stable",
+            "Regardless of any costs",
+            "Without any conditions",
+            "As an absolute certainty"
+          ],
+          "answer": 0,
+          "why": "Provided that introduces a condition."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "The committee recommended that the policy ___ revised.",
+          "options": [
+            "is",
+            "be",
+            "was",
+            "being"
+          ],
+          "answer": 1,
+          "why": "The mandative subjunctive uses the base form “be”."
+        }
+      ]
+    },
+    {
+      "id": "c1-nuance",
+      "tier": "advanced",
+      "title": "Nuance & Interpretation",
+      "icon": "potion",
+      "color": "lilac",
+      "interests": [
+        "media",
+        "travel",
+        "everyday"
+      ],
+      "description": "Recognize implied meaning and nuanced tone.",
+      "caseStudy": {"title":"Interpret a proposal review","scenario":"A reviewer sees promise in a proposal but raises a condition, asks for evidence, and hints at coordination problems.","mission":"Distinguish a qualified endorsement from certainty, doubt, and indirect criticism."},
+      "alternateCases": [{"title":"Read between the lines of a meeting","scenario":"A colleague calls an idea interesting, asks what evidence supports it, and politely hints that the plan was poorly coordinated.","mission":"Interpret hedging, implied criticism, and the difference between interest and agreement."}],
+      "level": "C1–C2",
+      "questions": [
+        {
+          "skill": "Listening",
+          "prompt": "What does “a qualified endorsement” imply?",
+          "options": [
+            "Support with reservations",
+            "Complete rejection",
+            "Unconditional praise",
+            "A change of subject"
+          ],
+          "answer": 0,
+          "why": "A qualified endorsement includes reservations.",
+          "audio": "I would offer a qualified endorsement. The approach has promise, provided the initial costs can be contained."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What is the speaker suggesting?",
+          "options": [
+            "The claim is unquestionable",
+            "The claim lacks evidence",
+            "The claim is irrelevant",
+            "The claim is new"
+          ],
+          "answer": 1,
+          "why": "The speaker questions whether evidence supports the claim.",
+          "audio": "That is an intriguing assertion, though I would be interested to see what evidence underpins it."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What is the speaker's tone?",
+          "options": [
+            "Restrained criticism",
+            "Unmixed delight",
+            "Open hostility",
+            "Total indifference"
+          ],
+          "answer": 0,
+          "why": "The polite wording conveys measured dissatisfaction.",
+          "audio": "The arrangements were, shall we say, less than ideal. A little more coordination would have helped considerably."
+        }
+      ]
+    }
+  ]
+}

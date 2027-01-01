@@ -1,0 +1,463 @@
+{
+  "lessons": [
+    {
+      "id": "vocabulary",
+      "title": "Vocabulary Trail",
+      "icon": "book",
+      "color": "gold",
+      "level": "A2",
+      "description": "Build everyday words and expressions.",
+      "questions": [
+        {
+          "skill": "Vocabulary",
+          "prompt": "The café is usually crowded at noon. What does “crowded” mean?",
+          "options": [
+            "Full of people",
+            "Closed for the day",
+            "Very quiet",
+            "Easy to find"
+          ],
+          "answer": 0,
+          "why": "Crowded describes a place with many people."
+        },
+        {
+          "skill": "Vocabulary",
+          "prompt": "Please ___ the meeting until Friday.",
+          "options": [
+            "borrow",
+            "postpone",
+            "collect",
+            "arrive"
+          ],
+          "answer": 1,
+          "why": "Postpone means to move an event to a later time."
+        },
+        {
+          "skill": "Vocabulary",
+          "prompt": "Which word is closest in meaning to “reliable”?",
+          "options": [
+            "Expensive",
+            "Curious",
+            "Dependable",
+            "Ordinary"
+          ],
+          "answer": 2,
+          "why": "A reliable person or thing can be trusted."
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar Dungeon",
+      "icon": "scroll",
+      "color": "lilac",
+      "level": "A2–B1",
+      "description": "Master sentence structure and verb tenses.",
+      "questions": [
+        {
+          "skill": "Grammar",
+          "prompt": "She ___ to the library every Saturday.",
+          "options": [
+            "go",
+            "goes",
+            "going",
+            "gone"
+          ],
+          "answer": 1,
+          "why": "A third-person singular subject takes “goes” in the present simple."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "If it rains tomorrow, we ___ at home.",
+          "options": [
+            "stayed",
+            "staying",
+            "will stay",
+            "have stayed"
+          ],
+          "answer": 2,
+          "why": "The first conditional uses if + present simple and will + base verb."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "They have lived here ___ 2020.",
+          "options": [
+            "for",
+            "since",
+            "during",
+            "until"
+          ],
+          "answer": 1,
+          "why": "Use “since” with a starting point in time."
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "title": "Listening Bay",
+      "icon": "headphones",
+      "color": "mint",
+      "level": "A2–B1",
+      "description": "Train your ears with short spoken prompts.",
+      "questions": [
+        {
+          "skill": "Listening",
+          "prompt": "When will the bus arrive?",
+          "options": [
+            "At 9:15",
+            "At 9:50",
+            "At 10:15",
+            "At 10:50"
+          ],
+          "answer": 2,
+          "why": "The announcement says the bus will arrive at ten fifteen.",
+          "audio": "Attention passengers. The bus to Riverside will arrive at ten fifteen."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What should the student bring?",
+          "options": [
+            "A laptop",
+            "A notebook",
+            "A passport",
+            "A camera"
+          ],
+          "answer": 1,
+          "why": "The teacher asks students to bring a notebook.",
+          "audio": "For tomorrow's class, please bring a notebook. You won't need your laptop."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "Why is the shop closing early?",
+          "options": [
+            "A staff meeting",
+            "A holiday",
+            "A power outage",
+            "A delivery"
+          ],
+          "answer": 0,
+          "why": "The speaker mentions a staff meeting.",
+          "audio": "The shop will close at four today because we have a staff meeting."
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "toeic",
+      "title": "TOEIC",
+      "subtitle": "Workplace English",
+      "icon": "trophy",
+      "color": "gold",
+      "minutes": 14,
+      "description": "Listening and reading in professional settings.",
+      "questions": [
+        {
+          "skill": "Reading",
+          "prompt": "What is the purpose of the notice?",
+          "options": [
+            "To announce a new hire",
+            "To change a delivery time",
+            "To request payment",
+            "To cancel a workshop"
+          ],
+          "answer": 1,
+          "why": "The notice gives a revised delivery time.",
+          "passage": "Delivery notice: The office supply order scheduled for Tuesday will arrive on Wednesday morning. Please clear space in the storage room."
+        },
+        {
+          "skill": "Grammar",
+          "type": "text",
+          "prompt": "Type the missing word: All expense reports must be submitted ___ Friday.",
+          "answer": "by",
+          "acceptedAnswers": ["by"],
+          "why": "“By Friday” establishes a deadline."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What will the speaker do next?",
+          "options": [
+            "Call a customer",
+            "Print an invoice",
+            "Book a room",
+            "Review a contract"
+          ],
+          "answer": 2,
+          "why": "The speaker says they will reserve the conference room.",
+          "audio": "The client confirmed the meeting. I'll reserve the conference room now."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "Who should contact the purchasing team?",
+          "options": [
+            "Employees who need new monitors",
+            "Customers seeking refunds",
+            "Visitors needing parking",
+            "Managers hiring interns"
+          ],
+          "answer": 0,
+          "why": "The email requests that staff needing monitors contact purchasing.",
+          "passage": "To all staff: New monitors are available for employees whose current screens are damaged. Contact the purchasing team to request a replacement."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "The new scheduling system ___ by all branch managers next month.",
+          "options": ["will test", "will be tested", "has testing", "is test"],
+          "answer": 1,
+          "why": "The future passive uses “will be” plus the past participle."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "What is employees' first step when requesting travel reimbursement?",
+          "options": ["Complete the online form", "Call the hotel directly", "Send receipts to a client", "Wait for a manager to book travel"],
+          "answer": 0,
+          "why": "The notice says employees should submit the online form first.",
+          "passage": "Travel reimbursement: Submit the online expense form within ten business days of returning. Attach itemized receipts, then send the form to your department manager for approval."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "Why is the appointment being rescheduled?",
+          "options": ["The technician is unavailable", "The equipment has arrived", "The customer changed offices", "The payment is overdue"],
+          "answer": 0,
+          "why": "The technician has to attend a training session.",
+          "audio": "I'm calling about your equipment inspection on Thursday. Our technician has to attend a training session, so could we move your appointment to Friday morning?"
+        },
+        {
+          "skill": "Vocabulary",
+          "prompt": "A “complimentary” breakfast at a hotel is ___ .",
+          "options": ["included at no extra charge", "available only in a suite", "served after checkout", "prepared by a guest"],
+          "answer": 0,
+          "why": "Complimentary means provided free of charge."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "Neither the manager nor the assistants ___ received the updated schedule.",
+          "options": ["has", "have", "was", "is"],
+          "answer": 1,
+          "why": "With “neither … nor,” the verb agrees with the nearer plural subject “assistants.”"
+        },
+        {
+          "skill": "Reading",
+          "prompt": "Which product is available for immediate collection?",
+          "options": ["The blue desk lamp", "The oak bookcase", "The folding chair", "The standing desk"],
+          "answer": 0,
+          "why": "The desk lamp is the only item marked as available today.",
+          "passage": "Warehouse update: Blue desk lamps are in stock for collection today. Oak bookcases arrive next week; folding chairs are back-ordered until the 18th. Standing desks may be ordered online for delivery."
+        }
+      ],
+      "writing": "Write a short email requesting a change to a meeting time.",
+      "speaking": "Explain how you would organize a team meeting."
+    },
+    {
+      "id": "toefl",
+      "title": "TOEFL",
+      "subtitle": "Academic English",
+      "icon": "scroll",
+      "color": "lilac",
+      "minutes": 16,
+      "description": "Academic reading, listening and language tasks.",
+      "questions": [
+        {
+          "skill": "Reading",
+          "prompt": "What is the main idea?",
+          "options": [
+            "Urban trees can reduce heat",
+            "Trees increase traffic",
+            "Cities receive no rainfall",
+            "All roofs are green"
+          ],
+          "answer": 0,
+          "why": "The passage focuses on the cooling effects of trees.",
+          "passage": "Urban trees provide shade and release water vapor through transpiration. Together, these processes can reduce local temperatures during hot weather."
+        },
+        {
+          "skill": "Vocabulary",
+          "prompt": "In the passage, “local” most nearly means ___ .",
+          "options": [
+            "nearby",
+            "ancient",
+            "global",
+            "artificial"
+          ],
+          "answer": 0,
+          "why": "Local refers to a nearby or particular area.",
+          "passage": "Tree cover can influence local temperatures in densely built neighborhoods."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "Why does the lecturer mention seeds?",
+          "options": [
+            "To describe a cooking method",
+            "To illustrate dispersal",
+            "To compare soil colors",
+            "To explain a measurement"
+          ],
+          "answer": 1,
+          "why": "Seeds carried by wind illustrate how plants spread.",
+          "audio": "Plants spread in several ways. For example, some seeds have lightweight structures that allow the wind to carry them far away."
+        },
+        {
+          "skill": "Grammar",
+          "type": "text",
+          "prompt": "Type the missing phrase: The researchers collected samples ___ they could compare the results.",
+          "answer": "so that",
+          "acceptedAnswers": ["so that"],
+          "why": "“So that” introduces the purpose of collecting samples."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "Why did the researchers repeat the measurements?",
+          "options": ["To check that the initial pattern was consistent", "To change the temperature of the lake", "To identify every species in the region", "To avoid recording seasonal information"],
+          "answer": 0,
+          "why": "Repeating measurements helped determine whether the pattern persisted.",
+          "passage": "Researchers measured water temperature at six points in a lake each month. They repeated each measurement on separate days to see whether the initial pattern was consistent rather than a result of unusual weather."
+        },
+        {
+          "skill": "Vocabulary",
+          "prompt": "In an academic passage, “retain” most nearly means ___ .",
+          "options": ["keep", "divide", "observe", "replace"],
+          "answer": 0,
+          "why": "Retain means to keep or continue to have something."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "Why does the professor discuss the lighthouse?",
+          "options": ["To give an example of a building adapted to a new use", "To explain how a coastline was measured", "To compare two navigation instruments", "To describe a nineteenth-century voyage"],
+          "answer": 0,
+          "why": "The lighthouse illustrates how an old structure became a research station.",
+          "audio": "A lighthouse once guided ships along the coast. After automation made its original role unnecessary, the building was converted into a small station where marine biologists monitor migration."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "The survey included students ___ had completed at least one field course.",
+          "options": ["who", "whose", "which", "where"],
+          "answer": 0,
+          "why": "Use “who” as the subject relative pronoun for people."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "What can be inferred about the second experiment?",
+          "options": ["It tested whether the first result could be reproduced", "It used fewer observations than the first", "It examined a different kind of instrument", "It rejected the original hypothesis before collecting data"],
+          "answer": 0,
+          "why": "The passage says the team repeated the procedure at another site.",
+          "passage": "A first experiment suggested that shaded seedlings used less water. The research team later repeated the procedure at a second site with a new group of plants to determine whether the result would hold under different conditions."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What does the lecturer say is still uncertain?",
+          "options": ["Whether the change lasts beyond the first year", "Whether the new equipment was delivered", "How many students attended the first lecture", "Which building will host the next meeting"],
+          "answer": 0,
+          "why": "The lecturer says longer-term data are not yet available.",
+          "audio": "The first-year results are encouraging. We should be careful, however, because we have not yet collected enough data to know whether the improvement lasts over time."
+        }
+      ],
+      "writing": "Summarize how urban trees affect city temperatures in your own words.",
+      "speaking": "Describe one benefit of studying in a group and explain why."
+    },
+    {
+      "id": "ielts",
+      "title": "IELTS",
+      "subtitle": "Academic skills",
+      "icon": "book",
+      "color": "mint",
+      "minutes": 16,
+      "description": "Practice academic reading and listening skills.",
+      "questions": [
+        {
+          "skill": "Reading",
+          "prompt": "Which statement is supported by the passage?",
+          "options": [
+            "The library opened in 1990",
+            "The library extended its hours",
+            "The library removed its books",
+            "The library stopped lending"
+          ],
+          "answer": 1,
+          "why": "The library now stays open two hours longer.",
+          "passage": "The university library extended its weekday opening hours from 8 p.m. to 10 p.m. during the examination period. Weekend hours remain unchanged."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "The extended hours apply to weekends. Choose the best answer.",
+          "options": [
+            "True",
+            "False",
+            "Not given"
+          ],
+          "answer": 1,
+          "why": "The passage specifies weekdays, so the weekend claim is false.",
+          "passage": "The university library extended its weekday opening hours from 8 p.m. to 10 p.m. during the examination period. Weekend hours remain unchanged."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "Where should participants meet?",
+          "options": [
+            "At the north entrance",
+            "At the south entrance",
+            "In room 12",
+            "At the café"
+          ],
+          "answer": 0,
+          "why": "The speaker specifies the north entrance.",
+          "audio": "The walking tour begins at nine. Please meet at the north entrance of the museum."
+        },
+        {
+          "skill": "Vocabulary",
+          "type": "text",
+          "prompt": "Type a phrase that means “a significant increase.”",
+          "answer": "a major rise",
+          "acceptedAnswers": ["a major rise", "major rise"],
+          "why": "Significant means important or considerable in this context."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "According to the passage, why did the town improve the riverside path?",
+          "options": ["To make it safer for pedestrians", "To create a new bus route", "To move the weekly market", "To reduce the number of trees"],
+          "answer": 0,
+          "why": "The project added lighting and a wider walking surface.",
+          "passage": "The riverside path was widened and new lights were installed after residents raised concerns about walking there after dark. The town expects the work to be completed before the summer festival."
+        },
+        {
+          "skill": "Grammar",
+          "prompt": "By the time the lecture begins, the guests ___ their seats.",
+          "options": ["will have taken", "take", "were taking", "have take"],
+          "answer": 0,
+          "why": "The future perfect describes an action completed before a future point."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "Which workshop will move to a different room?",
+          "options": ["The photography workshop", "The writing workshop", "The pottery workshop", "The history talk"],
+          "answer": 2,
+          "why": "The pottery workshop moves to Studio B.",
+          "audio": "A quick change to today's programme: the pottery workshop will now take place in Studio B because the main room needs extra tables. The photography and writing sessions are unchanged."
+        },
+        {
+          "skill": "Vocabulary",
+          "prompt": "A “substantial” improvement is ___ .",
+          "options": ["considerable", "temporary", "uncertain", "barely noticeable"],
+          "answer": 0,
+          "why": "Substantial means large or considerable in amount or degree."
+        },
+        {
+          "skill": "Reading",
+          "prompt": "The museum will remain open later on every weekday. Choose the best answer.",
+          "options": ["True", "False", "Not given"],
+          "answer": 1,
+          "why": "Later hours apply only on Wednesdays, not every weekday.",
+          "passage": "From 1 June, the museum will close at 8 p.m. on Wednesdays, two hours later than usual. Opening hours on other weekdays will not change."
+        },
+        {
+          "skill": "Listening",
+          "prompt": "What should listeners do before the guided walk?",
+          "options": ["Collect a numbered card", "Buy a drink", "Leave their bags outside", "Register on a website"],
+          "answer": 0,
+          "why": "Participants should collect a numbered card at the information desk.",
+          "audio": "The garden walk starts in ten minutes. Please collect a numbered card from the information desk and keep it with you; the guide will use the numbers to divide the group."
+        }
+      ],
+      "writing": "Discuss one advantage and one disadvantage of studying online.",
+      "speaking": "Describe a place where you enjoy learning and explain why."
+    }
+  ]
+}
