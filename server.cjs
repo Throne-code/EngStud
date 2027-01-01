@@ -96,6 +96,6 @@ function createApp(options = {}) {
 }
 if (require.main === module) {
   const port = Number(process.env.PORT || 8080);
-  createApp().listen(port, '127.0.0.1', () => console.log('LinguaQuest: http://127.0.0.1:'+port));
+  createApp().listen(port, '0.0.0.0', () => console.log('LinguaQuest listening on port '+port));
 }
 module.exports = {createApp, grade, checkGrammar};
